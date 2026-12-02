@@ -26,7 +26,7 @@ Wrappers are available for the most common functions:
 
 | Functions | Expression | Method | Output |
 |-----------|------------|--------|--------|
-| Logarithm | ``\mathrm{Log}(P)`` | [`logr`](@ref) | ``\mathcal{S}_{++}``|
+| Logarithm | ``\mathrm{Log}(P)`` | [`logr`](@ref) | ``\mathcal{S}``|
 | Exponential | ``\mathrm{Exp}(P)`` | [`expr`](@ref) |``\mathcal{S}_{++}``|
 | Square root | ``P^{1/2}`` | [`sqrtr`](@ref) |``\mathcal{S}_{++}``|
 | Inverse of the square root | ``P^{-1/2}`` | [`invsqrtr`](@ref) |``\mathcal{S}_{++}``|
