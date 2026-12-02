@@ -3,8 +3,6 @@
 #
 #   All rules can take as input a Matrix, Symmetric or Hermitian type. See test_bp_rules_EVD.jl.
 #   Each rule returns the primal and the `pullback` function, to be used later by any AutoDiff system.
-#   
-#   Copyright Marco Congedo, DR, PhD, CNRS (Grenoble) - Nov 2025
 #
 #   NB: Numerical argument that are not to be learnt receive a NoTangent() (see e.g. `relur`), 
 #   If they are to be learnt they receive a gradient (see e.g., `powerr_t`)
