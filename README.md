@@ -24,7 +24,7 @@ This package implements **primal functions** and **backpropagation rules** for *
 ## 🔗 Reference
 
 Congedo M. Bouchard F. and Bhatia R. (2026) **A new look at the Riemannian manifold of positive definite matrices**,
-*Transactions on Machine Learning research*.
+*Transactions on Machine Learning research* ([pdf](https://openreview.net/pdf?id=txJmrkxLxk)).
 
 ---
 
